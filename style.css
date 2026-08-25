@@ -1,0 +1,25 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #111827;
+    color: white;
+    margin: 0;
+}
+
+.container {
+    text-align: center;
+    padding-top: 150px;
+}
+
+h1 {
+    font-size: 42px;
+}
+
+.stack {
+    margin: 30px;
+    font-size: 22px;
+}
+
+.status {
+    color: #22c55e;
+    font-size: 20px;
+}
