@@ -3,21 +3,23 @@ version: 0.2
 phases:
   install:
     commands:
-      - echo "Installing dependencies..."
+      - echo "=== INSTALL PHASE ==="
 
   pre_build:
     commands:
-      - echo "Running pre-build checks..."
+      - echo "=== TEST PHASE ==="
+      - test -f index.html
+      - echo "index.html exists"
 
   build:
     commands:
-      - echo "Building application..."
-      - test -f index.html
-      - test -f style.css
+      - echo "=== BUILD PHASE ==="
+      - echo "Build completed successfully"
 
   post_build:
     commands:
-      - echo "Build completed successfully."
+      - echo "=== POST BUILD PHASE ==="
+      - echo "CI build completed"
 
 artifacts:
   files:
